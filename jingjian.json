@@ -188,14 +188,15 @@
       "name": "华为吧资源"
     },
     "48": {
-      "api": "https://lehootv.com/api.php/provide/vod",
-      "name": "乐活影视",
-      "detail": "https://lehootv.com"
-    },
-    "49": {
       "name": "🎬量子资源",
       "api": "https://cj.lzcaiji.com/api.php/provide/vod",
       "detail": "https://cj.lzcaiji.com"
+    },
+    "50": {
+      "api": "https://api.1080zyku.com/inc/api.php/provide/vod",
+      "name": "优质资源库",
+      "detail": "https://1080zyku.com",
+      "is_adult": false
     }
   }
 }
