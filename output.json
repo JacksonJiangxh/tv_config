@@ -242,21 +242,20 @@
       "name": "华为吧资源"
     },
     "48": {
-      "name": "🎬量子资源",
-      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
-      "detail": "https://cj.lzcaiji.com"
-    },
-    "49": {
-      "_comment": "备用",
-      "name": "🎬量子影视",
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
-      "detail": "https://lzizy.net"
-    },
-    "50": {
       "api": "https://api.1080zyku.com/inc/api.php/provide/vod",
       "name": "优质资源库",
       "detail": "https://1080zyku.com",
       "is_adult": false
+    },
+    "49": {
+      "name": "🎬暴风资源",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "detail": "https://bfzy.tv"
+    },
+    "50": {
+      "api": "https://lehootv.com/api.php/provide/vod",
+      "name": "乐活影视",
+      "detail": "https://lehootv.com"
     }
   },
   "custom_category": [
