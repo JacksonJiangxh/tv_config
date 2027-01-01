@@ -190,24 +190,23 @@
       "is_adult": false
     },
     "48": {
-      "name": "🎬暴风资源",
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "detail": "https://bfzy.tv"
-    },
-    "49": {
       "api": "https://lehootv.com/api.php/provide/vod",
       "name": "乐活影视",
       "detail": "https://lehootv.com"
     },
-    "50": {
+    "49": {
       "name": "🎬量子资源",
       "api": "https://cj.lzcaiji.com/api.php/provide/vod",
       "detail": "https://cj.lzcaiji.com"
     },
-    "52": {
+    "51": {
       "name": "🎬如意资源",
       "api": "https://cj.rycjapi.com/api.php/provide/vod",
       "detail": "https://www.ryzyw.com"
+    },
+    "52": {
+      "api": "https://360zy.com/api.php/provide/vod",
+      "name": "360资源"
     }
   }
 }
